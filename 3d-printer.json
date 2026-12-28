@@ -27,7 +27,6 @@
       }
     ],
     "cursorSync": "Off",
-    "description": "",
     "editable": true,
     "elements": {
       "panel-1": {
@@ -49,9 +48,9 @@
                       "kind": "DataQuery",
                       "spec": {
                         "editorMode": "builder",
-                        "expr": "{\"sensor.sofa_humidity_humidity_value\"}",
+                        "expr": "{\"sensor.filament_box_humidity_value\"}",
                         "instant": false,
-                        "legendFormat": "Sofa",
+                        "legendFormat": "Filament Box",
                         "range": true
                       },
                       "version": "v0"
@@ -71,9 +70,9 @@
                       "kind": "DataQuery",
                       "spec": {
                         "editorMode": "builder",
-                        "expr": "{\"sensor.office_humidity_value\"}",
+                        "expr": "{\"sensor.sofa_humidity_humidity_value\"}",
                         "instant": false,
-                        "legendFormat": "Office",
+                        "legendFormat": "Sofa",
                         "range": true
                       },
                       "version": "v0"
@@ -93,9 +92,9 @@
                       "kind": "DataQuery",
                       "spec": {
                         "editorMode": "builder",
-                        "expr": "{\"sensor.filament_box_humidity_value\"}",
+                        "expr": "{\"sensor.office_humidity_value\"}",
                         "instant": false,
-                        "legendFormat": "Filament Box",
+                        "legendFormat": "Office",
                         "range": true
                       },
                       "version": "v0"
